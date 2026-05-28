@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Love Page</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ffe6f0;
+    font-family:"Poppins", sans-serif;
+    overflow:hidden;
+}
+
+/* FIRST PAGE */
+
+.question-container{
+    text-align:center;
+}
+
+.bear-img{
+    width:220px;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.question{
+    font-size:3rem;
+    color:#ff2e88;
+    margin-bottom:30px;
+}
+
+.button-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.btn{
+    border:none;
+    border-radius:50px;
+    padding:14px 28px;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+    color:white;
+    box-shadow:0 4px 15px rgba(255,105,180,0.5);
+}
+
+#yesBtn{
+    background:#ff4f9a;
+}
+
+#noBtn{
+    background:#666;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* LOVE PAGE */
+
+.love-page,
+.sad-page{
+    display:none;
+    text-align:center;
+    animation:fade 1s ease;
+}
+
+.love-text{
+    font-size:4rem;
+    color:#ff2e88;
+}
+
+.sad-text{
+    font-size:4rem;
+    color:#444;
+}
+
+.bears{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+}
+
+.bears img,
+.sad-page img{
+    width:220px;
+    border-radius:20px;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:scale(0.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- FIRST PAGE -->
+
+<div class="question-container" id="firstPage">
+
+    <img class="bear-img"
+    src="https://i.pinimg.com/originals/c5/66/ed/c566edeb4c873ea961dbc3da7cbdaa0d.gif">
+
+    <h1 class="question">منت خۆشدەوێ❤️؟ </h1>
+
+    <div class="button-container">
+        <button class="btn" id="yesBtn" onclick="showLovePage()">
+            Yes 💖
+        </button>
+
+        <button class="btn" id="noBtn" onclick="showSadPage()">
+            No 💔
+        </button>
+    </div>
+
+</div>
+
+<!-- YES PAGE -->
+
+<div class="love-page" id="lovePage">
+
+    <h1 class="love-text">منیش تۆم خۆشدەوێ ❤️</h1>
+
+    <div class="bears">
+
+        <img src="https://media.tenor.com/uBQM6iJ_hsgAAAAM/hug-cute.gif">
+
+    </div>
+
+</div>
+
+<!-- NO PAGE -->
+
+<div class="sad-page" id="sadPage">
+
+    <h1 class="sad-text">😡 تۆ وا دەڵێیت؟</h1>
+
+    <img src="https://i.pinimg.com/originals/38/7a/db/387adb2cfa06323f299aec4ab5e399c7.gif">
+
+</div>
+
+<script>
+
+function showLovePage(){
+
+    document.getElementById("firstPage").style.display = "none";
+
+    document.getElementById("lovePage").style.display = "block";
+}
+
+function showSadPage(){
+
+    document.getElementById("firstPage").style.display = "none";
+
+    document.getElementById("sadPage").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
